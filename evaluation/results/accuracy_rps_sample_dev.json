@@ -1,0 +1,2621 @@
+{
+ "dataset": "rps_sample",
+ "split": "dev",
+ "images": 242,
+ "class_counts": {
+  "other": 65,
+  "open_palm": 51,
+  "fist": 67,
+  "victory": 59
+ },
+ "classifier_config": {
+  "backend": "rules",
+  "extend_threshold": 0.8,
+  "reach_threshold": 1.4,
+  "pinch_min_reach": 1.25,
+  "thumb_extend_threshold": 0.85,
+  "thumb_out_ratio": 0.7,
+  "pinch_threshold": 0.3,
+  "thumb_vertical_ratio": 1.0,
+  "min_recognizer_score": 0.5
+ },
+ "tracking_config": {
+  "num_hands": 1,
+  "min_detection_confidence": 0.6,
+  "min_presence_confidence": 0.5,
+  "min_tracking_confidence": 0.5,
+  "model_dir": ""
+ },
+ "conditions": {
+  "original": {
+   "hand_detection_rate": {
+    "landmarker": 0.9628099173553719,
+    "recognizer": 0.9628099173553719
+   },
+   "mean_ms_per_image": {
+    "landmarker": 22.244939735539788,
+    "recognizer": 22.783232148760572
+   },
+   "backends": {
+    "rules": {
+     "accuracy": 0.8801652892561983,
+     "macro_f1_gestures": 0.9181160384003467,
+     "per_class": {
+      "fist": {
+       "precision": 0.9824561403508771,
+       "recall": 0.835820895522388,
+       "f1": 0.9032258064516129,
+       "support": 67
+      },
+      "open_palm": {
+       "precision": 0.85,
+       "recall": 1.0,
+       "f1": 0.9189189189189189,
+       "support": 51
+      },
+      "other": {
+       "precision": 0.7727272727272727,
+       "recall": 0.7846153846153846,
+       "f1": 0.7786259541984732,
+       "support": 65
+      },
+      "victory": {
+       "precision": 0.9322033898305084,
+       "recall": 0.9322033898305084,
+       "f1": 0.9322033898305084,
+       "support": 59
+      }
+     },
+     "confusion": {
+      "rows": [
+       "fist",
+       "open_palm",
+       "other",
+       "victory"
+      ],
+      "cols": [
+       "fist",
+       "open_palm",
+       "other",
+       "victory"
+      ],
+      "matrix": [
+       [
+        56,
+        0,
+        11,
+        0
+       ],
+       [
+        0,
+        51,
+        0,
+        0
+       ],
+       [
+        1,
+        9,
+        51,
+        4
+       ],
+       [
+        0,
+        0,
+        4,
+        55
+       ]
+      ]
+     },
+     "markdown_scores": "| Class | Precision | Recall | F1 | Support |\n|---|---:|---:|---:|---:|\n| fist | 0.982 | 0.836 | 0.903 | 67 |\n| open_palm | 0.850 | 1.000 | 0.919 | 51 |\n| other | 0.773 | 0.785 | 0.779 | 65 |\n| victory | 0.932 | 0.932 | 0.932 | 59 |\n| **accuracy** | | | 0.880 | 242 |\n| **macro F1** | | | 0.918 | |",
+     "markdown_confusion": "| true \\ predicted | fist | open_palm | other | victory |\n|---|---:|---:|---:|---:|\n| **fist** | 56 | 0 | 11 | 0 |\n| **open_palm** | 0 | 51 | 0 | 0 |\n| **other** | 1 | 9 | 51 | 4 |\n| **victory** | 0 | 0 | 4 | 55 |",
+     "other_class_raw_predictions": {
+      "point": 8,
+      "none": 21,
+      "pinch": 3,
+      "three": 11,
+      "open_palm": 9,
+      "victory": 4,
+      "middle_pinch": 2,
+      "rock": 4,
+      "thumbs_up": 1,
+      "fist": 1,
+      "thumbs_down": 1
+     }
+    },
+    "mediapipe": {
+     "accuracy": 0.371900826446281,
+     "macro_f1_gestures": 0.24995190553583865,
+     "per_class": {
+      "fist": {
+       "precision": 1.0,
+       "recall": 0.08955223880597014,
+       "f1": 0.1643835616438356,
+       "support": 67
+      },
+      "open_palm": {
+       "precision": 1.0,
+       "recall": 0.1568627450980392,
+       "f1": 0.2711864406779661,
+       "support": 51
+      },
+      "other": {
+       "precision": 0.2995391705069124,
+       "recall": 1.0,
+       "f1": 0.46099290780141844,
+       "support": 65
+      },
+      "victory": {
+       "precision": 1.0,
+       "recall": 0.1864406779661017,
+       "f1": 0.3142857142857143,
+       "support": 59
+      }
+     },
+     "confusion": {
+      "rows": [
+       "fist",
+       "open_palm",
+       "other",
+       "victory"
+      ],
+      "cols": [
+       "fist",
+       "open_palm",
+       "other",
+       "victory"
+      ],
+      "matrix": [
+       [
+        6,
+        0,
+        61,
+        0
+       ],
+       [
+        0,
+        8,
+        43,
+        0
+       ],
+       [
+        0,
+        0,
+        65,
+        0
+       ],
+       [
+        0,
+        0,
+        48,
+        11
+       ]
+      ]
+     },
+     "markdown_scores": "| Class | Precision | Recall | F1 | Support |\n|---|---:|---:|---:|---:|\n| fist | 1.000 | 0.090 | 0.164 | 67 |\n| open_palm | 1.000 | 0.157 | 0.271 | 51 |\n| other | 0.300 | 1.000 | 0.461 | 65 |\n| victory | 1.000 | 0.186 | 0.314 | 59 |\n| **accuracy** | | | 0.372 | 242 |\n| **macro F1** | | | 0.250 | |",
+     "markdown_confusion": "| true \\ predicted | fist | open_palm | other | victory |\n|---|---:|---:|---:|---:|\n| **fist** | 6 | 0 | 61 | 0 |\n| **open_palm** | 0 | 8 | 43 | 0 |\n| **other** | 0 | 0 | 65 | 0 |\n| **victory** | 0 | 0 | 48 | 11 |",
+     "other_class_raw_predictions": {
+      "none": 39,
+      "pinch": 3,
+      "three": 11,
+      "thumbs_up": 4,
+      "middle_pinch": 2,
+      "rock": 4,
+      "point": 1,
+      "thumbs_down": 1
+     }
+    },
+    "canned": {
+     "accuracy": 0.371900826446281,
+     "macro_f1_gestures": 0.24995190553583865,
+     "per_class": {
+      "fist": {
+       "precision": 1.0,
+       "recall": 0.08955223880597014,
+       "f1": 0.1643835616438356,
+       "support": 67
+      },
+      "open_palm": {
+       "precision": 1.0,
+       "recall": 0.1568627450980392,
+       "f1": 0.2711864406779661,
+       "support": 51
+      },
+      "other": {
+       "precision": 0.2995391705069124,
+       "recall": 1.0,
+       "f1": 0.46099290780141844,
+       "support": 65
+      },
+      "victory": {
+       "precision": 1.0,
+       "recall": 0.1864406779661017,
+       "f1": 0.3142857142857143,
+       "support": 59
+      }
+     },
+     "confusion": {
+      "rows": [
+       "fist",
+       "open_palm",
+       "other",
+       "victory"
+      ],
+      "cols": [
+       "fist",
+       "open_palm",
+       "other",
+       "victory"
+      ],
+      "matrix": [
+       [
+        6,
+        0,
+        61,
+        0
+       ],
+       [
+        0,
+        8,
+        43,
+        0
+       ],
+       [
+        0,
+        0,
+        65,
+        0
+       ],
+       [
+        0,
+        0,
+        48,
+        11
+       ]
+      ]
+     },
+     "markdown_scores": "| Class | Precision | Recall | F1 | Support |\n|---|---:|---:|---:|---:|\n| fist | 1.000 | 0.090 | 0.164 | 67 |\n| open_palm | 1.000 | 0.157 | 0.271 | 51 |\n| other | 0.300 | 1.000 | 0.461 | 65 |\n| victory | 1.000 | 0.186 | 0.314 | 59 |\n| **accuracy** | | | 0.372 | 242 |\n| **macro F1** | | | 0.250 | |",
+     "markdown_confusion": "| true \\ predicted | fist | open_palm | other | victory |\n|---|---:|---:|---:|---:|\n| **fist** | 6 | 0 | 61 | 0 |\n| **open_palm** | 0 | 8 | 43 | 0 |\n| **other** | 0 | 0 | 65 | 0 |\n| **victory** | 0 | 0 | 48 | 11 |",
+     "other_class_raw_predictions": {
+      "none": 59,
+      "thumbs_up": 4,
+      "point": 1,
+      "thumbs_down": 1
+     }
+    }
+   },
+   "errors": [
+    {
+     "backend": "rules",
+     "file": "none/1189.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/122.jpg",
+     "true": "other",
+     "predicted": "victory",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/1446.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/1488.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/1643.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/1650.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/1799.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/1906.jpg",
+     "true": "other",
+     "predicted": "victory",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/327.jpg",
+     "true": "other",
+     "predicted": "victory",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/424.jpg",
+     "true": "other",
+     "predicted": "fist",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/57.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/613.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/823.jpg",
+     "true": "other",
+     "predicted": "victory",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "none/939.jpg",
+     "true": "other",
+     "predicted": "open_palm",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/158.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/158.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/165.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/165.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/170.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/170.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/18.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/18.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/183.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/183.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/249.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/249.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/258.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/258.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/276.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/276.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/284.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/284.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/306.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/306.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/339.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/339.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/37.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/37.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/401.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/401.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/406.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/406.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/411.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/411.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/461.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/461.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/472.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/472.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/477.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/477.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/483.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/483.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/504.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/504.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/51.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/51.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/518.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/518.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/539.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/539.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/601.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/601.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/654.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/654.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/657.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/657.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/677.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/677.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/690.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/690.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/734.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/734.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/811.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/811.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/832.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/832.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/865.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/865.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/884.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/884.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/89.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/89.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/890.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/890.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/898.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/898.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/901.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/901.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/91.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/91.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/918.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/918.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/919.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/919.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/944.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/944.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/955.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/955.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "paper/971.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "paper/971.jpg",
+     "true": "open_palm",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/1.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/1.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/133.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/133.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/152.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/152.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/165.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/165.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/193.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/193.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/211.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/211.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/211.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/216.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/216.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/223.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/223.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/234.jpg",
+     "true": "fist",
+     "predicted": "pinch",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/234.jpg",
+     "true": "fist",
+     "predicted": "pinch",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/234.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/238.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/238.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/239.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/239.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/239.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/244.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/244.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/244.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/254.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/254.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/28.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/28.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/286.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/286.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/318.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/318.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/320.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/320.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/348.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/348.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/351.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/351.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/356.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/356.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/376.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/376.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/392.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/392.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/392.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/407.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/407.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/428.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/428.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/435.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/435.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/435.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/441.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/441.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/523.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/523.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/536.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/536.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/54.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/54.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/546.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/546.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/546.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/548.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/548.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/560.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/560.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/565.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/565.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/567.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/567.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/593.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/593.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/593.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/595.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/595.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/617.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/617.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/687.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/687.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/687.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "rules",
+     "file": "rock/722.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/722.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "canned",
+     "file": "rock/722.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": false
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/750.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/750.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "rock/764.jpg",
+     "true": "fist",
+     "predicted": "thumbs_down",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/764.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/764.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/771.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/771.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/776.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/776.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/796.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/796.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/818.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/818.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/834.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/834.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/868.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/868.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/872.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/872.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/875.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/875.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/88.jpg",
+     "true": "fist",
+     "predicted": "thumbs_down",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/88.jpg",
+     "true": "fist",
+     "predicted": "thumbs_down",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/891.jpg",
+     "true": "fist",
+     "predicted": "thumbs_down",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/891.jpg",
+     "true": "fist",
+     "predicted": "thumbs_down",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/894.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/894.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/896.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/896.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/905.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/905.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/915.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/915.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/922.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/922.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/929.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/929.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/931.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/931.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/942.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/942.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/945.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/945.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "rock/956.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "rock/956.jpg",
+     "true": "fist",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "scissors/149.jpg",
+     "true": "victory",
+     "predicted": "three",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/149.jpg",
+     "true": "victory",
+     "predicted": "three",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/149.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/196.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/196.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/23.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/23.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/232.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/232.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/239.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/239.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/261.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/261.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/264.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/264.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/276.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/276.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/278.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/278.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/301.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/301.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/306.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/306.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/321.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/321.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/323.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/323.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/338.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/338.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/382.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/382.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/397.jpg",
+     "true": "victory",
+     "predicted": "point",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/397.jpg",
+     "true": "victory",
+     "predicted": "point",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/428.jpg",
+     "true": "victory",
+     "predicted": "point",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/428.jpg",
+     "true": "victory",
+     "predicted": "point",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/436.jpg",
+     "true": "victory",
+     "predicted": "point",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/436.jpg",
+     "true": "victory",
+     "predicted": "point",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/463.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/463.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/5.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/5.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "scissors/50.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/50.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/50.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/520.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/520.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/549.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/549.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/559.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/559.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/568.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/568.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/596.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/596.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/602.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/602.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/614.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/614.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "scissors/630.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/630.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/630.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/631.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/631.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/64.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/64.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/641.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/641.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/670.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/670.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/673.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/673.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/691.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/691.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/707.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/707.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/715.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/715.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/753.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/753.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/785.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/785.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/788.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/788.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/792.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/792.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/798.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/798.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/819.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/819.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/866.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/866.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/90.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/90.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/925.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/925.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/930.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/930.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "rules",
+     "file": "scissors/968.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "mediapipe",
+     "file": "scissors/968.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    },
+    {
+     "backend": "canned",
+     "file": "scissors/968.jpg",
+     "true": "victory",
+     "predicted": "none",
+     "hand_found": true
+    }
+   ]
+  }
+ }
+}
