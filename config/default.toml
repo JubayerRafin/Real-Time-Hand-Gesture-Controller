@@ -1,0 +1,71 @@
+# Gesture Controller configuration.
+# Every value below is the built-in default; copy this file, keep only what you
+# change, and run:  gesture-controller --config my.toml
+# Full reference: docs/CONFIGURATION.md
+
+[camera]
+index = 0          # webcam index (0 = default camera)
+width = 640
+height = 480
+fps = 30
+mirror = true      # flip horizontally so moving your hand right moves the cursor right
+
+[tracking]
+num_hands = 1
+min_detection_confidence = 0.6
+min_presence_confidence = 0.5
+min_tracking_confidence = 0.5
+model_dir = ""     # empty = ~/.cache/gesture-controller/models (or $GESTURE_CONTROLLER_MODEL_DIR)
+
+[classifier]
+backend = "rules"              # "rules" (geometry) or "mediapipe" (Google's Gesture Recognizer)
+extend_threshold = 0.80        # finger straightness needed to count as extended (1.0 = straight)
+reach_threshold = 1.40         # wrist-to-tip / wrist-to-knuckle needed to count as extended (~2 open, ~1 curled)
+pinch_min_reach = 1.25         # pinching finger must reach this far (rejects a fist as a pinch)
+thumb_extend_threshold = 0.85
+thumb_out_ratio = 0.70         # thumb tip distance from the index middle joint, in palm sizes
+pinch_threshold = 0.30         # thumb-to-fingertip distance, in palm sizes
+thumb_vertical_ratio = 1.0     # how vertical the thumb must be for thumbs up/down
+min_recognizer_score = 0.5     # mediapipe backend only
+
+[stabilizer]
+stable_frames = 3              # frames a gesture must hold before it counts
+
+[cursor]
+x_min = 0.15                   # active region of the camera frame (0..1)
+y_min = 0.15
+x_max = 0.85
+y_max = 0.85
+sensitivity = 1.0              # >1 = less hand movement for the same cursor travel
+edge_margin_px = 2
+filter = "one_euro"            # "one_euro", "ema" or "none"
+min_cutoff = 1.0               # One Euro: lower = smoother when still
+beta = 0.007                   # One Euro: higher = less lag when moving fast
+d_cutoff = 1.0
+ema_alpha = 0.35
+
+[scroll]
+speed = 60.0                   # scroll clicks per full-frame hand movement
+deadzone = 0.015
+invert = false
+
+[actions]
+drag_hold_s = 0.35             # hold a pinch this long to start dragging
+cooldown_s = 0.8               # minimum time between two one-shot actions
+repeat_interval_s = 0.25       # volume repeat rate while held
+
+[overlay]
+enabled = true
+show_timings = false
+
+[bindings]                     # gesture = action  (gesture-controller --list-actions)
+point = "move_cursor"
+pinch = "left_click"
+middle_pinch = "right_click"
+victory = "scroll"
+thumbs_up = "volume_up"
+thumbs_down = "volume_down"
+fist = "play_pause"
+three = "next_track"
+rock = "previous_track"
+open_palm = "none"
