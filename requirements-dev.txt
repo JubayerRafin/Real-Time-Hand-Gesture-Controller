@@ -1,0 +1,5 @@
+# Test and lint tools. The unit tests do not need MediaPipe, OpenCV or a camera.
+pytest>=8
+pytest-cov>=5
+ruff>=0.6
+tomli>=2.0; python_version < "3.11"
