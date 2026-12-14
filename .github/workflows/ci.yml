@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-unit-tests:
+    name: Lint and unit tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install dev tools only (unit tests need no MediaPipe, camera or display)
+        run: pip install -r requirements-dev.txt
+      - name: Ruff lint
+        run: ruff check .
+      - name: Ruff format check
+        run: ruff format --check .
+      - name: Unit tests with coverage
+        run: pytest --cov=gesture_controller --cov-report=term-missing
+
+  integration:
+    name: Integration tests (MediaPipe on CPU)
+    runs-on: ubuntu-latest
+    needs: lint-and-unit-tests
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: System libraries MediaPipe needs
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libegl1 libgles2
+      - name: Cache model files
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/gesture-controller/models
+          key: mediapipe-models-v1
+      - name: Install the package
+        run: pip install -e . -r requirements-dev.txt
+      - name: Integration tests
+        run: pytest -m integration -v

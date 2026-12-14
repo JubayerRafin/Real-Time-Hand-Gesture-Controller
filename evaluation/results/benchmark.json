@@ -1,0 +1,244 @@
+{
+  "frame_size": [
+    640,
+    480
+  ],
+  "photos": 12,
+  "hold_frames": 30,
+  "warmup_frames_dropped": 10,
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "logical_cpus": 4,
+  "python": "3.13.18",
+  "mediapipe": "1.4.0",
+  "opencv": "5.1.0",
+  "runs": {
+    "1": {
+      "cpus_visible": 1,
+      "preprocess": {
+        "frames": 350,
+        "mean_ms": 0.189,
+        "p50_ms": 0.1821,
+        "p95_ms": 0.2295,
+        "max_ms": 0.293,
+        "fps_mean": 5291.4
+      },
+      "landmarker_video_hand": {
+        "frames": 350,
+        "mean_ms": 8.7132,
+        "p50_ms": 8.6295,
+        "p95_ms": 9.4014,
+        "max_ms": 11.411,
+        "fps_mean": 114.8,
+        "hand_found_rate": 1.0
+      },
+      "landmarker_video_no_hand": {
+        "frames": 50,
+        "mean_ms": 10.1595,
+        "p50_ms": 10.0662,
+        "p95_ms": 11.1496,
+        "max_ms": 13.426,
+        "fps_mean": 98.4
+      },
+      "landmarker_image_hand": {
+        "frames": 50,
+        "mean_ms": 20.1583,
+        "p50_ms": 19.8993,
+        "p95_ms": 22.9971,
+        "max_ms": 23.998,
+        "fps_mean": 49.6
+      },
+      "recognizer_video_hand": {
+        "frames": 350,
+        "mean_ms": 8.8805,
+        "p50_ms": 8.6159,
+        "p95_ms": 10.6986,
+        "max_ms": 15.11,
+        "fps_mean": 112.6
+      },
+      "classifier_rules": {
+        "frames": 7200,
+        "mean_ms": 0.0224,
+        "p50_ms": 0.0207,
+        "p95_ms": 0.0297,
+        "max_ms": 1.301,
+        "fps_mean": 44656.4
+      },
+      "stabiliser_engine": {
+        "frames": 7200,
+        "mean_ms": 0.0014,
+        "p50_ms": 0.001,
+        "p95_ms": 0.0041,
+        "max_ms": 0.033,
+        "fps_mean": 719521.1
+      },
+      "overlay": {
+        "frames": 350,
+        "mean_ms": 0.4222,
+        "p50_ms": 0.4084,
+        "p95_ms": 0.5958,
+        "max_ms": 1.21,
+        "fps_mean": 2368.8
+      },
+      "pipeline_hand": {
+        "frames": 350,
+        "mean_ms": 10.4413,
+        "p50_ms": 9.9485,
+        "p95_ms": 13.5364,
+        "max_ms": 16.329,
+        "fps_mean": 95.8
+      }
+    },
+    "2": {
+      "cpus_visible": 2,
+      "preprocess": {
+        "frames": 350,
+        "mean_ms": 0.179,
+        "p50_ms": 0.1737,
+        "p95_ms": 0.211,
+        "max_ms": 0.553,
+        "fps_mean": 5587.5
+      },
+      "landmarker_video_hand": {
+        "frames": 350,
+        "mean_ms": 10.4615,
+        "p50_ms": 9.9956,
+        "p95_ms": 13.1814,
+        "max_ms": 16.009,
+        "fps_mean": 95.6,
+        "hand_found_rate": 1.0
+      },
+      "landmarker_video_no_hand": {
+        "frames": 50,
+        "mean_ms": 11.158,
+        "p50_ms": 10.9524,
+        "p95_ms": 12.7551,
+        "max_ms": 13.746,
+        "fps_mean": 89.6
+      },
+      "landmarker_image_hand": {
+        "frames": 50,
+        "mean_ms": 23.2672,
+        "p50_ms": 21.9572,
+        "p95_ms": 29.4517,
+        "max_ms": 30.325,
+        "fps_mean": 43.0
+      },
+      "recognizer_video_hand": {
+        "frames": 350,
+        "mean_ms": 10.7747,
+        "p50_ms": 10.443,
+        "p95_ms": 13.5994,
+        "max_ms": 15.093,
+        "fps_mean": 92.8
+      },
+      "classifier_rules": {
+        "frames": 7200,
+        "mean_ms": 0.0237,
+        "p50_ms": 0.0209,
+        "p95_ms": 0.0358,
+        "max_ms": 0.218,
+        "fps_mean": 42163.8
+      },
+      "stabiliser_engine": {
+        "frames": 7200,
+        "mean_ms": 0.0014,
+        "p50_ms": 0.001,
+        "p95_ms": 0.0039,
+        "max_ms": 0.45,
+        "fps_mean": 702762.2
+      },
+      "overlay": {
+        "frames": 350,
+        "mean_ms": 0.3541,
+        "p50_ms": 0.3328,
+        "p95_ms": 0.504,
+        "max_ms": 1.131,
+        "fps_mean": 2823.7
+      },
+      "pipeline_hand": {
+        "frames": 350,
+        "mean_ms": 11.3887,
+        "p50_ms": 11.1336,
+        "p95_ms": 13.7383,
+        "max_ms": 16.441,
+        "fps_mean": 87.8
+      }
+    },
+    "4": {
+      "cpus_visible": 4,
+      "preprocess": {
+        "frames": 350,
+        "mean_ms": 0.1727,
+        "p50_ms": 0.1674,
+        "p95_ms": 0.2011,
+        "max_ms": 0.252,
+        "fps_mean": 5790.3
+      },
+      "landmarker_video_hand": {
+        "frames": 350,
+        "mean_ms": 11.7691,
+        "p50_ms": 11.5074,
+        "p95_ms": 15.4126,
+        "max_ms": 15.888,
+        "fps_mean": 85.0,
+        "hand_found_rate": 1.0
+      },
+      "landmarker_video_no_hand": {
+        "frames": 50,
+        "mean_ms": 13.3789,
+        "p50_ms": 12.5894,
+        "p95_ms": 16.9859,
+        "max_ms": 18.187,
+        "fps_mean": 74.7
+      },
+      "landmarker_image_hand": {
+        "frames": 50,
+        "mean_ms": 23.3949,
+        "p50_ms": 22.9576,
+        "p95_ms": 27.8096,
+        "max_ms": 30.603,
+        "fps_mean": 42.7
+      },
+      "recognizer_video_hand": {
+        "frames": 350,
+        "mean_ms": 10.8864,
+        "p50_ms": 10.4263,
+        "p95_ms": 13.8475,
+        "max_ms": 27.655,
+        "fps_mean": 91.9
+      },
+      "classifier_rules": {
+        "frames": 7200,
+        "mean_ms": 0.0226,
+        "p50_ms": 0.0203,
+        "p95_ms": 0.0321,
+        "max_ms": 0.849,
+        "fps_mean": 44329.4
+      },
+      "stabiliser_engine": {
+        "frames": 7200,
+        "mean_ms": 0.0014,
+        "p50_ms": 0.0007,
+        "p95_ms": 0.0037,
+        "max_ms": 1.246,
+        "fps_mean": 708715.9
+      },
+      "overlay": {
+        "frames": 350,
+        "mean_ms": 0.3589,
+        "p50_ms": 0.3391,
+        "p95_ms": 0.511,
+        "max_ms": 1.473,
+        "fps_mean": 2786.0
+      },
+      "pipeline_hand": {
+        "frames": 350,
+        "mean_ms": 10.6037,
+        "p50_ms": 10.4392,
+        "p95_ms": 12.2297,
+        "max_ms": 15.203,
+        "fps_mean": 94.3
+      }
+    }
+  }
+}

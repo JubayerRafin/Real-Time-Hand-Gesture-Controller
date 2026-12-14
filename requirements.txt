@@ -1,0 +1,6 @@
+# Runtime dependencies (CPU only; no GPU or CUDA packages needed)
+mediapipe>=0.10.14
+opencv-contrib-python>=4.8  # same OpenCV build MediaPipe installs; avoids two cv2 packages
+numpy>=1.24
+pyautogui>=0.9.54
+tomli>=2.0; python_version < "3.11"
