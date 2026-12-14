@@ -1,5 +1,9 @@
 # Real-Time Hand Gesture Controller
 
+[![CI](https://github.com/JubayerRafin/Real-Time-Hand-Gesture-Controller/actions/workflows/ci.yml/badge.svg)](https://github.com/JubayerRafin/Real-Time-Hand-Gesture-Controller/actions/workflows/ci.yml)
+![Python 3.10-3.12](https://img.shields.io/badge/python-3.10--3.12-blue)
+![CPU only](https://img.shields.io/badge/runs%20on-CPU%20only-informational)
+
 Control your computer with hand gestures in front of an ordinary webcam: move the
 cursor, click, drag, scroll, change the volume and control media playback. It runs
 entirely on the **CPU** (no GPU, no CUDA) at well above webcam frame rate, and every
@@ -11,6 +15,9 @@ part of it is measured: accuracy on held-out real photos and per-stage CPU laten
 | **Speed** | ~10.5 ms per 640×480 frame on **one** CPU core, about 95 FPS ([details](docs/EVALUATION.md#5-cpu-speed)) |
 | **Tests** | 164 unit tests that need no camera, plus integration tests with the real models |
 | **Platforms** | Windows, macOS, Linux (X11); Python 3.10–3.12 |
+
+<!-- Demo: record a 10-second GIF of moving the cursor, clicking and scrolling, save it as docs/demo.gif:
+![Gesture controller demo](docs/demo.gif) -->
 
 ## How it works (one paragraph)
 
